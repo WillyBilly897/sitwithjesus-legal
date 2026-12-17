@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SitWithJesus</title>
+<meta name="description" content="Legal information for the SitWithJesus content publishing application.">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #5c5c5c; --rule: #e4e4e4; --accent: #6b4f9e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141414; --fg: #ececec; --muted: #a0a0a0; --rule: #2e2e2e; --accent: #b79ce0;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #141414; --fg: #ececec; --muted: #a0a0a0; --rule: #2e2e2e; --accent: #b79ce0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 0 16px;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 64px 0 96px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0 0 48px; }
+  nav { border-top: 1px solid var(--rule); padding-top: 32px; }
+  nav a {
+    display: block; padding: 18px 0; border-bottom: 1px solid var(--rule);
+    color: var(--fg); text-decoration: none; font-weight: 600;
+  }
+  nav a span { display: block; font-weight: 400; color: var(--muted); font-size: 0.92rem; }
+  nav a:hover { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SitWithJesus</h1>
+  <p class="sub">Short-form clips from the preaching of Pastor Philip Anthony Mitchell.</p>
+  <nav>
+    <a href="./privacy.html">Privacy Policy
+      <span>What data the application handles, and what it does not collect.</span></a>
+    <a href="./terms.html">Terms of Service
+      <span>Terms governing use of the application.</span></a>
+  </nav>
+  <footer>
+    <p>SitWithJesus is operated by a single individual. It is not affiliated with,
+    endorsed by, or sponsored by TikTok, Meta, Google, or X.</p>
+  </footer>
+</main>
+</body>
+</html>
